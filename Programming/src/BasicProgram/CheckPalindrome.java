@@ -12,7 +12,7 @@ public class CheckPalindrome {
 		while(temp != 0) {
 			int rem = temp % 10;
 			rev = rev *10 + rem;
-			System.out.println(rev);
+//			System.out.println(rev);
 			temp /= 10;
 		}
 		return num == rev;
