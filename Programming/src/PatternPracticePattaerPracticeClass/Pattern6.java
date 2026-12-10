@@ -1,4 +1,4 @@
-package Pattern;
+package PatternPracticePattaerPracticeClass;
 
 public class Pattern6 {
 	public static void main(String[]args){
