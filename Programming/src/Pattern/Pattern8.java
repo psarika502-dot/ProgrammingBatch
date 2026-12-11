@@ -1,6 +1,6 @@
 package Pattern;
 
-public class Patter8 {
+public class Pattern8 {
 	public static void main(String[]agrs) {
 		int num = 3;
 		for(int i = 1; i < num*2; i++) {
