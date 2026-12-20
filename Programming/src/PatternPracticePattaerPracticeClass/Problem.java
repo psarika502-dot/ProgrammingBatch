@@ -2,22 +2,22 @@ package PatternPracticePattaerPracticeClass;
 import java.util.Scanner;
 public class Problem {
 	public static void main(String []args) {
-		int num = 145;
-		System.out.println(isPerfect(num));
+		String s = "aabbc";
+		Frequecy(s);
 	}
-	public static boolean isPerfect(int num) {
-		int temp = num;
-		int sum = 0;
-		while(temp != 0) {
-			int rem = temp % 10;
-			int mul = 1;
-			for(int i = 1; i <= rem; i++) {
-				mul = mul * i;
+	public static void Frequecy(String s) {
+		String res = "";
+		for(int i = 1; i < s.length(); i++) {
+			int count = 0;
+			char ch1 = s.charAt(i);
+			for(int j = i+1; j<s.length(); j++) {
+				char ch2 = s.charAt(j);
+				if(ch1 == ch2) {
+					count++;
+				}
 			}
-			sum +=mul;
-			temp/=10;
+			if(count == 0) res+=ch1;
 		}
-		return num == sum;
-		
+		System.out.println(res);
 	}
 }
